@@ -1,8 +1,10 @@
 <div align="center">
 
-<a href="https://github.com/CzarnyDot/ClickToDeploy/raw/main/docs/ClickToDeploy-prezentacja.mp4"><img src="docs/zapowiedz.gif" alt="ClickToDeploy w akcji: instalacja, rozpoznanie klucza i aktualizacja" width="860"></a>
 
-**[▶ Obejrzyj cały film z dźwiękiem (76 s)](https://github.com/CzarnyDot/ClickToDeploy/raw/main/docs/ClickToDeploy-prezentacja.mp4)**
+
+https://github.com/user-attachments/assets/724b31fe-7239-47f0-bc27-0366afa15cab
+
+
 
 # ClickToDeploy
 
