@@ -25,19 +25,30 @@ Jeden przenośny plik `.exe` dla Windows 10 i 11, bez instalatora.
 
 |   |   |
 |---|---|
-| ⚡ **Szybka instalacja** | Kafelki najpopularniejszych wersji Office: LTSC 2024 Standard i Professional Plus, Home 2024, Home & Business 2024, LTSC 2021, Microsoft 365 Apps for business. Wybierasz, klikasz „Zainstaluj”, resztę robi program. |
+| 🪄 **Mam klucz produktu** | Wklejasz klucz, a program sam rozpoznaje edycję Office, w razie potrzeby usuwa niezgodny Office, instaluje właściwą edycję, osadza klucz, tworzy skróty i aktywuje Office. Przed startem pokazuje cały plan. |
+| ⚡ **Szybka instalacja** | Kafelki najpopularniejszych wersji Office: LTSC 2024 Standard i Professional Plus, Home 2024, Home & Business 2024, LTSC 2021, Microsoft 365 Apps for business. Wybierasz, klikasz „Zainstaluj”, resztę robi program: z postępem pobierania w procentach i skrótami Word, Excel i PowerPoint na pulpicie. |
 | 🧩 **Konfigurator zaawansowany** | Pełny katalog produktów (Office, Visio, Project, Microsoft 365) z datami końca wsparcia, kanały aktualizacji, język, architektura, podgląd `configuration.xml` na żywo, import i eksport XML. |
 | 🔑 **Licencje i klucze** | Instalacja i usuwanie kluczy, aktywacja online, rozpoznawanie edycji Office po samym kluczu (offline), podgląd licencji subskrypcyjnych Microsoft 365. |
-| 🧹 **Deinstalacja i czyszczenie** | Zwykła deinstalacja Click-to-Run i starszych wersji MSI, a gdy to nie wystarczy, głębokie czyszczenie pozostałości z kopią zapasową rejestru. |
+| 🧹 **Naprawa, deinstalacja i czyszczenie** | Szybka i online naprawa Office, zwykła deinstalacja Click-to-Run i starszych wersji MSI, a gdy to nie wystarczy, głębokie czyszczenie pozostałości z kopią zapasową rejestru. Do tego usuwanie dołączanych do Windows aplikacji ze Sklepu, które dublują Office. |
 | 🔄 **Automatyczne aktualizacje** | Program sam informuje o nowej wersji i aktualizuje się jednym kliknięciem, zawsze po sprawdzeniu podpisu. |
 
 ## Jak to wygląda
+
+### Mam klucz produktu
+
+Pole na samej górze Szybkiej instalacji. Wklej klucz, a program sprawdzi go bez internetu (edycja,
+typ licencji, literówki) i porówna z tym, co jest na komputerze. Pod polem od razu widać plan: co
+zostanie usunięte, co zainstalowane, w jakiej architekturze i języku oraz czy będzie aktywacja.
+Jeśli ta edycja już jest, program tylko osadzi klucz i aktywuje Office. Przy kluczu z pudełka
+(Home, Home & Business, Microsoft 365 Personal lub Family) podpowiada przypisanie go do konta
+Microsoft. Otwarte aplikacje Office zostaną zamknięte, więc program uprzedza o nich przed startem.
 
 ### Bezpieczna instalacja
 
 Przed każdą instalacją program pokazuje, co dokładnie zrobi: produkty, kanał, język, ostrzeżenia
 (np. o usuwaniu starszych wersji MSI) i konflikty z tym, co już jest na komputerze. Nic nie startuje
-bez Twojej zgody.
+bez Twojej zgody. W trakcie widać postęp pobierania w procentach, także na ikonie na pasku zadań,
+a koniec każdej dłuższej operacji program sygnalizuje dźwiękiem.
 
 <img src="docs/okno-kontroli.png" alt="Okno kontroli przed instalacją" width="860">
 
@@ -63,6 +74,14 @@ i raportach są zawsze maskowane.
 Najpierw standardowa deinstalacja. Jeśli Office zostawił po sobie ślady albo instalacja została
 przerwana, głębokie czyszczenie usuwa pozostałości Click-to-Run, klucze rejestru i tokeny licencji.
 **Twoje pliki (`.docx`, `.xlsx`, `.pst` i inne) nigdy nie są usuwane.**
+
+Gdy Office działa, ale coś w nim szwankuje, wystarczy naprawa: szybka (bez internetu, kilka minut)
+albo online (Office pobierany od nowa, kilka GB, nie da się jej przerwać).
+
+Osobna lista pokazuje aplikacje ze Sklepu dołączane do Windows, które dublują Office albo reklamują
+subskrypcję (Microsoft 365, nowy Outlook, Copilot, OneNote dla Windows 10, Microsoft Teams). Wybrane
+usuniesz dla wszystkich kont i z obrazu systemu. Microsoft Teams jest domyślnie niezaznaczony, bo ten
+sam pakiet to także Teams służbowy i szkolny.
 
 <img src="docs/deinstalacja.png" alt="Deinstalacja i czyszczenie" width="860">
 
@@ -113,8 +132,8 @@ minisign -Vm ClickToDeploy.exe -P RWQPQvz0FbRkblbct+JW0kEhEkGwKyZFd2O0HbQLjDZEMd
 ## Prywatność i bezpieczeństwo
 
 * Program nie wysyła żadnych danych. Łączy się tylko z serwerami Microsoftu (pobieranie Office,
-  aktywacja) i z tym repozytorium (sprawdzenie nowej wersji). Skrypty wbudowane (np. WinUtil)
-  pobierają swoje pliki dopiero wtedy, gdy sam je uruchomisz.
+  aktywacja, strona przypisania klucza do konta, gdy sam ją otworzysz) i z tym repozytorium
+  (sprawdzenie nowej wersji). Skrypty wbudowane są w tej wersji wyłączone.
 * Każdy pobrany `setup.exe` jest sprawdzany: musi mieć ważny podpis Microsoft Corporation.
 * Pliki robocze i logi trafiają do `%ProgramData%\OfficeDeploy`, dostępnego tylko dla administratorów.
 * Przed czyszczeniem rejestru powstaje kopia zapasowa.
