@@ -26,13 +26,13 @@ ClickToDeploy to przenośna aplikacja dla Windows 10 i 11. Rozpoznaje edycję Of
 | Naprawa i usuwanie Office | Uruchom szybką naprawę lub dostępną dla danej edycji naprawę online. Odinstaluj pakiety Click-to-Run i MSI. Przed głębokim czyszczeniem sprawdź zakres zmian. Program tworzy kopię zapasową rejestru. |
 | Aktualizacje programu | Przy starcie aplikacja sprawdza dostępność wydania na GitHubie. Po wybraniu aktualizacji weryfikuje podpis pobranego pliku przed podmianą. |
 
-## Co zmieniło się w wersji 0.1.4
+## Co zmieniło się w wersji 0.1.5
 
-- W pasku bocznym wybierzesz język polski lub angielski oraz motyw jasny, ciemny albo zgodny z Windows.
-- Po nieudanej aktywacji program wyjaśnia typowe przyczyny błędu i podpowiada dalsze kroki.
-- Kontrola przed instalacją wykrywa więcej konfliktów z Visio, Project i aplikacjami Volume.
-- Podczas operacji program pokazuje bieżący etap i blokuje pozostałe działania. **Rozpoczętej operacji nie można anulować z poziomu aplikacji.**
-- Dla Office 2016 Volume wyłączono naprawę online ze względu na ryzyko usunięcia pakietu. Nadal można skorzystać z szybkiej naprawy.
+- Program rozpoznaje klucze Windows i nie instaluje ich, bo taki klucz zastąpiłby klucz systemu.
+- Klucz, którego program nie rozpoznaje (np. Office 2013), nie powoduje usunięcia zainstalowanego Office.
+- Doszły pojedyncze aplikacje Office 2024 i 2021 (np. Word, Excel, Access) oraz pakiety Office LTSC 2021 SPLA.
+- Okno instalacji i zakładka **Zaawansowane** sprawdzają wpisany klucz i ostrzegają, gdy należy do innej edycji.
+- W trakcie operacji nie da się przypadkiem zamknąć okna programu. **Rozpoczętej operacji nie można anulować z poziomu aplikacji.**
 
 ## Pierwsze uruchomienie
 
