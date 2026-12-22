@@ -1,114 +1,44 @@
-<div align="center">
-
-
-
-https://github.com/user-attachments/assets/724b31fe-7239-47f0-bc27-0366afa15cab
-
-
-
 # ClickToDeploy
 
-**Instalacja Microsoft Office jednym kliknięciem, porządek z licencjami i czysta deinstalacja.**
-Jeden przenośny plik `.exe` dla Windows 10 i 11, bez instalatora.
+**Masz klucz do Office? Wklej go i sprawdź, którą edycję zainstalować.**
 
-[![Najnowsza wersja](https://img.shields.io/github/v/release/CzarnyDot/ClickToDeploy?label=wersja&color=2563eb)](https://github.com/CzarnyDot/ClickToDeploy/releases/latest)
-[![Pobrania](https://img.shields.io/github/downloads/CzarnyDot/ClickToDeploy/total?label=pobrania&color=16a34a)](https://github.com/CzarnyDot/ClickToDeploy/releases)
-![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
+ClickToDeploy to przenośna aplikacja dla Windows 10 i 11. Rozpoznaje edycję Office na podstawie klucza, porównuje ją z pakietami na komputerze i pokazuje plan instalacji. W tym samym oknie sprawdzisz licencje, naprawisz Office lub usuniesz pozostałości po starej instalacji.
 
-### [⬇ Pobierz ClickToDeploy.exe](https://github.com/CzarnyDot/ClickToDeploy/releases/latest/download/ClickToDeploy.exe)
+**[Pobierz ClickToDeploy.exe](https://github.com/CzarnyDot/ClickToDeploy/releases/latest/download/ClickToDeploy.exe)** · [Historia wydań](https://github.com/CzarnyDot/ClickToDeploy/releases) · [Obejrzyj film po polsku (40 s)](docs/ClickToDeploy-GitHub.mp4)
 
-<img src="docs/szybka-instalacja.png" alt="Ekran Szybkiej instalacji" width="860">
+[![Plan instalacji Office LTSC Standard 2024 po wklejeniu przykładowego klucza](docs/ClickToDeploy.jpg)](docs/ClickToDeploy-GitHub.mp4)
 
-</div>
+## Od klucza do instalacji
 
-## Co dostajesz
+1. **Wpisz lub wklej klucz** w polu **Mam klucz produktu** na górze zakładki **Szybka instalacja**. Program zamieni litery na wielkie i doda myślniki co pięć znaków. Możesz też wkleić fragment wiadomości zawierający klucz. Aplikacja wyodrębni go z tekstu.
+2. **Sprawdź plan.** Zobaczysz rozpoznaną edycję, typ licencji, architekturę, język i przewidywane kroki aktywacji. Jeśli odpowiednia edycja jest już zainstalowana, kreator może zastosować klucz bez ponownego pobierania Office.
+3. **Zapisz otwarte dokumenty i uruchom operację.** Kreator może zamknąć aplikacje Office. Jeśli musi usunąć niezgodny pakiet, poprosi o osobne potwierdzenie. Przy części kluczy detalicznych wskaże, jak przypisać zakup do konta Microsoft.
 
-|   |   |
-|---|---|
-| 🪄 **Mam klucz produktu** | Wklejasz klucz, a program sam rozpoznaje edycję Office, w razie potrzeby usuwa niezgodny Office, instaluje właściwą edycję, osadza klucz, tworzy skróty i aktywuje Office. Przed startem pokazuje cały plan. |
-| ⚡ **Szybka instalacja** | Kafelki najpopularniejszych wersji Office: LTSC 2024 Standard i Professional Plus, Home 2024, Home & Business 2024, LTSC 2021, Microsoft 365 Apps for business. Wybierasz, klikasz „Zainstaluj”, resztę robi program: z postępem pobierania w procentach i skrótami Word, Excel i PowerPoint na pulpicie. |
-| 🧩 **Konfigurator zaawansowany** | Pełny katalog produktów (Office, Visio, Project, Microsoft 365) z datami końca wsparcia, kanały aktualizacji, język, architektura, podgląd `configuration.xml` na żywo, import i eksport XML. |
-| 🔑 **Licencje i klucze** | Instalacja i usuwanie kluczy, aktywacja online, rozpoznawanie edycji Office po samym kluczu (offline), podgląd licencji subskrypcyjnych Microsoft 365. |
-| 🧹 **Naprawa, deinstalacja i czyszczenie** | Szybka i online naprawa Office, zwykła deinstalacja Click-to-Run i starszych wersji MSI, a gdy to nie wystarczy, głębokie czyszczenie pozostałości z kopią zapasową rejestru. Do tego usuwanie dołączanych do Windows aplikacji ze Sklepu, które dublują Office. |
-| 🔄 **Automatyczne aktualizacje** | Program sam informuje o nowej wersji i aktualizuje się jednym kliknięciem, zawsze po sprawdzeniu podpisu. |
+> Rozpoznawanie obsługiwanych kluczy działa offline. Pomaga wykryć literówki, ale nie potwierdza ważności licencji ani liczby dostępnych aktywacji. Wynik rozpoznania i status licencji w filmie są przykładowe.
 
-## Jak to wygląda
+## Pozostałe funkcje
 
-### Mam klucz produktu
+| Zadanie | Jak pomoże ClickToDeploy |
+| --- | --- |
+| Instalacja bez podawania klucza na start | Wybierz kafelek Office LTSC, Home, Home & Business lub Microsoft 365 Apps for business. Ustaw język, architekturę i skróty. |
+| Konfiguracja wdrożenia | W zakładce **Zaawansowane** dobierz Office, Visio lub Project, kanał aktualizacji i aplikacje. Sprawdź podgląd `configuration.xml` na żywo, zaimportuj plik lub zapisz go na później. |
+| Zarządzanie licencjami | Sprawdź stan aktywacji MAK, KMS i Retail oraz licencje subskrypcyjne Microsoft 365. Dodaj lub usuń klucz, uruchom aktywację albo skopiuj raport z zamaskowanymi kluczami. |
+| Naprawa i usuwanie Office | Uruchom szybką naprawę lub dostępną dla danej edycji naprawę online. Odinstaluj pakiety Click-to-Run i MSI. Przed głębokim czyszczeniem sprawdź zakres zmian. Program tworzy kopię zapasową rejestru. |
+| Aktualizacje programu | Przy starcie aplikacja sprawdza dostępność wydania na GitHubie. Po wybraniu aktualizacji weryfikuje podpis pobranego pliku przed podmianą. |
 
-Pole na samej górze Szybkiej instalacji. Wklej klucz, a program sprawdzi go bez internetu (edycja,
-typ licencji, literówki) i porówna z tym, co jest na komputerze. Pod polem od razu widać plan: co
-zostanie usunięte, co zainstalowane, w jakiej architekturze i języku oraz czy będzie aktywacja.
-Jeśli ta edycja już jest, program tylko osadzi klucz i aktywuje Office. Przy kluczu z pudełka
-(Home, Home & Business, Microsoft 365 Personal lub Family) podpowiada przypisanie go do konta
-Microsoft. Otwarte aplikacje Office zostaną zamknięte, więc program uprzedza o nich przed startem.
+## Co zmieniło się w wersji 0.1.4
 
-### Bezpieczna instalacja
-
-Przed każdą instalacją program pokazuje, co dokładnie zrobi: produkty, kanał, język, ostrzeżenia
-(np. o usuwaniu starszych wersji MSI) i konflikty z tym, co już jest na komputerze. Nic nie startuje
-bez Twojej zgody. W trakcie widać postęp pobierania w procentach, także na ikonie na pasku zadań,
-a koniec każdej dłuższej operacji program sygnalizuje dźwiękiem.
-
-<img src="docs/okno-kontroli.png" alt="Okno kontroli przed instalacją" width="860">
-
-### Konfigurator dla wymagających
-
-Zaznacz dowolne produkty, ustaw kanał i język, a program na bieżąco buduje plik konfiguracji
-Office Deployment Tool i pilnuje jego poprawności. Gotowy XML możesz też wczytać albo zapisać.
-
-<img src="docs/zaawansowane.png" alt="Katalog produktów w konfiguratorze" width="860">
-
-<img src="docs/zaawansowane-xml.png" alt="Podgląd configuration.xml" width="860">
-
-### Licencje pod kontrolą
-
-Wpisz klucz, a ClickToDeploy powie, do jakiej edycji Office należy, czy nie ma literówki i jakiego
-jest typu (Retail, MAK, KMS). Jednym przyciskiem zainstalujesz pasującą wersję. Klucze w logach
-i raportach są zawsze maskowane.
-
-<img src="docs/licencje.png" alt="Rozpoznawanie klucza produktu" width="860">
-
-### Czysta deinstalacja
-
-Najpierw standardowa deinstalacja. Jeśli Office zostawił po sobie ślady albo instalacja została
-przerwana, głębokie czyszczenie usuwa pozostałości Click-to-Run, klucze rejestru i tokeny licencji.
-**Twoje pliki (`.docx`, `.xlsx`, `.pst` i inne) nigdy nie są usuwane.**
-
-Gdy Office działa, ale coś w nim szwankuje, wystarczy naprawa: szybka (bez internetu, kilka minut)
-albo online (Office pobierany od nowa, kilka GB, nie da się jej przerwać).
-
-Osobna lista pokazuje aplikacje ze Sklepu dołączane do Windows, które dublują Office albo reklamują
-subskrypcję (Microsoft 365, nowy Outlook, Copilot, OneNote dla Windows 10, Microsoft Teams). Wybrane
-usuniesz dla wszystkich kont i z obrazu systemu. Microsoft Teams jest domyślnie niezaznaczony, bo ten
-sam pakiet to także Teams służbowy i szkolny.
-
-<img src="docs/deinstalacja.png" alt="Deinstalacja i czyszczenie" width="860">
-
-### Aktualizacje jednym kliknięciem
-
-<img src="docs/aktualizacja.png" alt="Pasek dostępnej aktualizacji" width="860">
-
-Przy starcie program sprawdza, czy jest nowsza wersja. Pobrany plik musi mieć prawidłowy podpis
-cyfrowy, inaczej aktualizacja jest odrzucana. Jeśli nowa wersja nie wystartuje, program sam wraca
-do poprzedniej.
-
-## Wymagania
-
-* Windows 10 lub 11, 64 bit.
-* Konto z uprawnieniami administratora (program poprosi o nie przy starcie).
-* Microsoft Edge WebView2 Runtime: jest w każdym aktualnym Windows 10 i 11. Na systemach bez
-  Edge (np. Windows 10 LTSC) zainstaluj go ze
-  [strony Microsoftu](https://developer.microsoft.com/microsoft-edge/webview2/).
-* Internet przy instalacji Office: pakiety pobierane są prosto z serwerów Microsoftu.
+- W pasku bocznym wybierzesz język polski lub angielski oraz motyw jasny, ciemny albo zgodny z Windows.
+- Po nieudanej aktywacji program wyjaśnia typowe przyczyny błędu i podpowiada dalsze kroki.
+- Kontrola przed instalacją wykrywa więcej konfliktów z Visio, Project i aplikacjami Volume.
+- Podczas operacji program pokazuje bieżący etap i blokuje pozostałe działania. **Rozpoczętej operacji nie można anulować z poziomu aplikacji.**
+- Dla Office 2016 Volume wyłączono naprawę online ze względu na ryzyko usunięcia pakietu. Nadal można skorzystać z szybkiej naprawy.
 
 ## Pierwsze uruchomienie
 
-1. Pobierz [`ClickToDeploy.exe`](https://github.com/CzarnyDot/ClickToDeploy/releases/latest/download/ClickToDeploy.exe)
-   i uruchom. Instalacja nie jest potrzebna.
-2. Plik nie ma jeszcze podpisu Authenticode, więc Windows może pokazać okno
-   „System Windows ochronił ten komputer”. Kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
-3. Potwierdź monit kontroli konta użytkownika (UAC).
+Potrzebujesz 64-bitowego Windows 10 lub 11, uprawnień administratora oraz [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Pobieranie pakietów Office i aktywacja online wymagają internetu.
+
+Pobierz plik z [oficjalnego wydania](https://github.com/CzarnyDot/ClickToDeploy/releases/latest), sprawdź go i uruchom. ClickToDeploy działa bez instalatora. Windows poprosi o uprawnienia administratora.
 
 ### Sprawdzenie pliku (opcjonalnie)
 
@@ -129,21 +59,10 @@ RWQPQvz0FbRkblbct+JW0kEhEkGwKyZFd2O0HbQLjDZEMdfCpB87FS7l
 minisign -Vm ClickToDeploy.exe -P RWQPQvz0FbRkblbct+JW0kEhEkGwKyZFd2O0HbQLjDZEMdfCpB87FS7l
 ```
 
-## Prywatność i bezpieczeństwo
+## Dane i licencje
 
-* Program nie wysyła żadnych danych. Łączy się tylko z serwerami Microsoftu (pobieranie Office,
-  aktywacja, strona przypisania klucza do konta, gdy sam ją otworzysz) i z tym repozytorium
-  (sprawdzenie nowej wersji). Skrypty wbudowane są w tej wersji wyłączone.
-* Każdy pobrany `setup.exe` jest sprawdzany: musi mieć ważny podpis Microsoft Corporation.
-* Pliki robocze i logi trafiają do `%ProgramData%\OfficeDeploy`, dostępnego tylko dla administratorów.
-* Przed czyszczeniem rejestru powstaje kopia zapasowa.
+Pliki robocze i dzienniki znajdziesz w `%ProgramData%\OfficeDeploy`. Program sprawdza podpis Microsoftu w pliku `setup.exe` narzędzia Office Deployment Tool. Przed dołączeniem zrzutu ekranu lub konfiguracji XML do zgłoszenia usuń pełny klucz produktu i dane konta.
 
-## Ważne
+ClickToDeploy wymaga własnej licencji Office lub Microsoft 365. Nie dostarcza kluczy i nie omija aktywacji. To niezależny projekt, niezwiązany z firmą Microsoft.
 
-* ClickToDeploy **nie zawiera i nie udostępnia licencji** ani narzędzi do obchodzenia aktywacji.
-  Do korzystania z Office potrzebujesz własnej licencji (klucz, serwer KMS w firmie albo
-  subskrypcja Microsoft 365).
-* To niezależny projekt, niezwiązany z firmą Microsoft. Microsoft, Office i Microsoft 365 są
-  znakami towarowymi Microsoft Corporation.
-* To repozytorium zawiera tylko wydania programu. Błędy i propozycje zgłaszaj w
-  [Issues](https://github.com/CzarnyDot/ClickToDeploy/issues).
+Repozytorium zawiera wydania programu. Błędy i propozycje możesz zgłaszać w [Issues](https://github.com/CzarnyDot/ClickToDeploy/issues).
